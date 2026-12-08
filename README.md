@@ -69,8 +69,11 @@
 ## 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DrosherJC&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DrosherJC&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribuciones">
+</p>
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Estadísticas de GitHub">
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Lenguajes más usados">
 </p>
 
 ---
