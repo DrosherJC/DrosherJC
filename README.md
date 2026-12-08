@@ -2,9 +2,9 @@
 <h3 align="center">Desarrollador de Software · DBA en formación — SQL Server · Oracle 26ai · Azure</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jose-bunay/"><img src="https://img.shields.io/badge/LinkedIn-jose--bunay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Quito-Ecuador-FFD100?style=for-the-badge" alt="Quito, Ecuador">
-  <img src="https://img.shields.io/badge/Abierto%20a-pasantías-2ea44f?style=for-the-badge" alt="Abierto a pasantías">
+  <a href="https://www.linkedin.com/in/jose-bunay/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <img src="./assets/badges/quito.svg" alt="Quito, Ecuador">
+  <img src="./assets/badges/pasantias.svg" alt="Abierto a pasantías">
 </p>
 
 ---
@@ -33,29 +33,29 @@
 
 **Bases de datos**
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis%20%2F%20Valkey-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![SQL Server](./assets/badges/sqlserver.svg)
+![Oracle](./assets/badges/oracle.svg)
+![PostgreSQL](./assets/badges/postgresql.svg)
+![MySQL](./assets/badges/mysql.svg)
+![MongoDB](./assets/badges/mongodb.svg)
+![Redis](./assets/badges/redis.svg)
+![Firebase](./assets/badges/firebase.svg)
 
 **Datos y nube**
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=flat-square&logo=knime&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Azure](./assets/badges/azure.svg)
+![Power BI](./assets/badges/powerbi.svg)
+![KNIME](./assets/badges/knime.svg)
+![Python](./assets/badges/python.svg)
 
 **Desarrollo**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Java](./assets/badges/java.svg)
+![JavaScript](./assets/badges/javascript.svg)
+![React](./assets/badges/react.svg)
+![Vite](./assets/badges/vite.svg)
+![Git](./assets/badges/git.svg)
+![Linux](./assets/badges/linux.svg)
 
 ## 🚀 Proyectos destacados
 
